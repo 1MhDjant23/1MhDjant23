@@ -77,6 +77,11 @@ As a student at **1337 MED**, I'm working through challenging projects that buil
 - 🎨 **Graphics Programming** - Creating visual applications
 - 🔧 **Unix/Linux Systems** - Deep understanding of operating systems
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/exoks/exoks/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/exoks/exoks/output/github-snake.svg">
+  <img alt="github-snake" src="https://raw.githubusercontent.com/exoks/exoks/output/github-snake.svg" style="visibility: visible; max-width: 100%;">
+</picture>
 ---
 
 ## 🌐 Connect With Me
